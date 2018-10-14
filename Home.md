@@ -1,4 +1,4 @@
-Welcome to the discovering-drupal wiki!
+Welcome to the discover-drupal wiki!
 
 Documenting Drupal through Discovery
 
