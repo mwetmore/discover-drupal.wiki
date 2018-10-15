@@ -38,4 +38,11 @@ Configure to taste.
 
 ## Add modules
 
-composer require drupal/module_filter drupal/admin_toolbar
+`composer require drupal/module_filter drupal/admin_toolbar`
+
+**Enable Modules**
+
+```
+cd web  
+drush en -y module_filter admin_toolbar
+```
