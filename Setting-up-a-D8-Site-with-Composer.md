@@ -1,7 +1,7 @@
 ## Initial composer command
 
 ```
-composer create-project drupal-composer/drupal-project:8.x-dev discovering_drupal-sandbox --stability dev --no-interaction
+composer create-project drupal-composer/drupal-project:8.x-dev discovering_drupal_sandbox --stability dev --no-interaction
 ```
 
 No need to run composer install or update
