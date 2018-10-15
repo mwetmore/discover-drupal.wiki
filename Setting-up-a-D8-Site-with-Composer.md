@@ -16,7 +16,7 @@ I'm running Nginx.  Apache puts config elsewhere.
 nano /usr/local/etc/httpd/extra/httpd-vhosts.conf
 ```
 
-Edit the vhost file  
+Edit the vhost file.  Remember to replace my user name with yours.   
 
 ```
 <VirtualHost *:80>
