@@ -42,7 +42,10 @@ Configure to taste.
 
 ## Add modules
 
-`composer require drupal/module_filter drupal/admin_toolbar`
+```
+cd ~/Sites/discovering_drupal_sandbox  
+composer require drupal/module_filter drupal/admin_toolbar
+```
 
 **Enable Modules**
 
