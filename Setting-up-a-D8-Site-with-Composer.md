@@ -35,3 +35,7 @@ Go to
 `http://discovering-drupal.test`
 
 Configure to taste.
+
+## Add modules
+
+composer require drupal/module_filter drupal/admin_toolbar
