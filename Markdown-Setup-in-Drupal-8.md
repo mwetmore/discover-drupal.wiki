@@ -24,7 +24,9 @@ http://discovering-drupal.test/admin/modules#other
 ```
 Enable the Libraries module
 
-Create a libraries folder in the docroot
+Create a _libraries_ folder in the docroot
 
-Download the PHP Markdown library from `https://github.com/michelf/php-markdown/archive/lib.zip`, unpack it and place it in the "libraries" directory in Drupal root folder.
+Download the PHP Markdown library from  
+`https://github.com/michelf/php-markdown/archive/lib.zip`
+Unpack it and place it in the "libraries" directory in Drupal root folder.
 If it doesn't exist you need to create it.
