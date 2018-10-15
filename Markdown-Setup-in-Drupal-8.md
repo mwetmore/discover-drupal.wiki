@@ -1,10 +1,15 @@
-Need the libraries module, too
+Download the markdown and libraries modules
 
 ```
 composer require drupal/markdown drupal/libraries
 ```
 
-Go to 
+DRUSH
+```
+drush en -y markdown libraries
+```
+
+URL 
 ```
 http://discovering-drupal.test/admin/modules#input-filters
 ```
@@ -21,5 +26,5 @@ Enable the Libraries module
 
 Create a libraries folder in the docroot
 
-Download the PHP Markdown library from https://github.com/michelf/php-markdown/archive/lib.zip, unpack it and place it in the "libraries" directory in Drupal root folder.
+Download the PHP Markdown library from `https://github.com/michelf/php-markdown/archive/lib.zip`, unpack it and place it in the "libraries" directory in Drupal root folder.
 If it doesn't exist you need to create it.
