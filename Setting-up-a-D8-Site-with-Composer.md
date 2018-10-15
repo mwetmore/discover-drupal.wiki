@@ -27,20 +27,28 @@ Edit the vhost file
 
 Add the new site to your local hosts file  
 
-```sudo nano /etc/hosts```
+```
+sudo nano /etc/hosts
+```
 
 Add  
-```127.0.0.1     discovering-drupal.test```
+```
+127.0.0.1     discovering-drupal.test
+```
 
 Restart the web server
 
-```sudo apachectl restart```
+```
+sudo apachectl restart
+```
 
 ## Configure Drupal
 
 Go to 
 
-```http://discovering-drupal.test```
+```
+http://discovering-drupal.test
+```
 
 Configure to taste.
 
