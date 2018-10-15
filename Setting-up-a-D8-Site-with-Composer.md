@@ -1,6 +1,8 @@
 ## Initial composer command
 
-```composer create-project drupal-composer/drupal-project:8.x-dev discovering_drupal-sandbox --stability dev --no-interaction```
+```
+composer create-project drupal-composer/drupal-project:8.x-dev discovering_drupal-sandbox --stability dev --no-interaction
+```
 
 No need to run composer install or update
 
@@ -10,7 +12,9 @@ No need to run composer install or update
 
 I'm running Nginx.  Apache puts config elsewhere.
 
-```nano /usr/local/etc/httpd/extra/httpd-vhosts.conf```
+```
+nano /usr/local/etc/httpd/extra/httpd-vhosts.conf
+```
 
 Edit the vhost file  
 
