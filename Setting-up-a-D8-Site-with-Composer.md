@@ -28,3 +28,10 @@ Restart the web server
 
 `sudo apachectl restart`
 
+## Configure Drupal
+
+Go to 
+
+`http://discovering-drupal.test`
+
+Configure to taste.
